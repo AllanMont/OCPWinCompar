@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import './App.css'
 import { compareDocuments } from './compare.js'
 import { extractPdfLines } from './extractPdfText.js'
+import { AccessGate } from './AccessGate'
 
 const SLOTS = [
   {
@@ -273,6 +274,7 @@ export default function App() {
   }, [files.ocp, files.winpharma])
 
   return (
+<AccessGate>
     <main className="app">
       <header className="app-header">
         <p className="eyebrow">OCP / WinPharma</p>
@@ -296,5 +298,6 @@ export default function App() {
       </div>
       <Results status={status} result={result} error={error} />
     </main>
+</AccessGate>
   )
 }

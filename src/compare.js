@@ -62,6 +62,7 @@ export function compareDocuments(ocpLines, winLines) {
 
   for (const code of codes) {
     const ocpRow = ocp.byCode.get(code)
+console.log("ocpRow : " + JSON.stringify(ocpRow))
     const winRow = win.byCode.get(code)
     const delivered = ocpRow?.delivered ?? 0
     const received = winRow?.received ?? 0
