@@ -1,0 +1,417 @@
+PHARMACIE AUBE ROUGE Mr JOLIVET Adrien et Mr BUDYNSKI Nicola                                             34170 CASTELNAU LE LEZ
+342030749                                                                                                Tél :   0411751722
+500 ROUTE DE NIMES                                                                                       Fax/Télécopie :
+
+
+
+                                              Commande Grossiste  N  250358
+                                              Date:                04/12/2026
+        Page:    1                            Fournisseur:         1-OCP OCP
+
+
+                Code13Réf                                                   Nom                                          Qté            QtéR
+                          5420071703542       8 PERL HUI D BAIN MAUVE PRF LAVANDE                                               2            0
+                          5420071703573       8 PERL HUI D BAIN ROS TRANSP PRF FRU PASS                                         2            0
+                        34009 3887570 6       ACIDE FUSIDIQUE 2% VTS CR TUB15G                                                  1            1
+                        34009 3031481 4       ADAP./BENZ.ZEN 0,1/2,5% GEL30G                                                    2            0
+                        34009 4924327 3       ADAPALENE 0,1% TEVA CREME TUB 30G                                                16            0
+                        34009 4924296 2       ADAPALENE 0,1% ZTV CREME TUB 30G                                                  6            0
+                        34009 3442307 9       ADRIGYL 10 000UI/ML SOL BUV 10ML                                                  2            2
+                        34009 3406033 5       AIROMIR 100MCG/DOSE AUTOHALER 200                                                15            3
+                          3700006231886       AIRPLUS CHAUSSETTE BLANCHE                                                        2            0
+                          3700006231909       AIRPLUS CHAUSSETTE BLEU MARINE                                                    2            0
+                          3700006231916       AIRPLUS CHAUSSETTE MARRON                                                         2            0
+                          3700006231893       AIRPLUS CHAUSSETTE VERA                                                           2            0
+                        34009 3492044 8       ALDARA 5% CREME SACHET 12                                                         1            1
+                        34009 3336686 5       ALFACALCIDOL 1MCG THERAMEX CAPS 30                                                1            1
+                        34009 3421050 1       AMAREL 4MG CPR 30                                                                 3            0
+                        34009 4981495 4       AMOROLFINE 5% VTS VERNIS FL 2,5ML                                                48            0
+                        34009 3001066 2       AMOXICILLINE 1G MYLAN CPR DISP6.                                                  4            4
+                        34009 2792838 3       AMOXICILLINE 500MG ZTV PDR 60ML                                                   4            4
+                        34009 3267672 9       ANTADYS 100MG CPR 15                                                              2            2
+                        34009 3030342 9       ASARED 100MG CPR BT90                                                             6            0
+                        34009 3031324 4       ASARED 75MG CPR BT30                                                             12            0
+                        34009 3031325 1       ASARED 75MG CPR BT90                                                              4            0
+                        34009 3023064 0       ASCOFER 33MG GELU FL90                                                            3            0
+                        34009 3023000 8       ASPIRINE PROTECT 100MG                                                            3            3
+                        34009 3019225 2       AURICULARUM PDR+SOL AURIC 10ML 1                                                  2            2
+                        34009 3820382 0       AZYTER 15MG/G COL UNIDOSE 6                                                       1            1
+                        34009 3030487 7       BACLOFENE VIA 10MG CPR BT30                                                       8            8
+                        34009 3019529 1       BAQSIMI 3MG PDR NASALE UNISODE 1                                                 48            0
+                          3665678001680       BARRE CHOCO PROTEINEE BROWNIE                                                     2            0
+                          3665678001697       BARRE CHOCO PROTEINEE COCO                                                        2            0
+                          3665678001192       BARRE COOCKIE MOELLEUX CHOCO BLANC                                                2            0
+                        34010 6019541 0       BD EMERALD 3P L S A/A SRG 10ML1                                                   2            0
+                          0382903040001       BD MICROLANC HYPO 30G                                                             2            0
+                          0382903065721       BD SER PREREMPLI POSIFLUSH 10ML                                                   2            0
+                        34009 3005595 3       BETAMETHASONE 0,05% BGR CR TUB 30G                                             403             0
+                          3770013529672       BIOGYNE TODDL'AIR 5ANS+ INHAL1                                                    2            0
+                          3770026119044       BOOSTER FRUIT DE DRAGON                                                           2            0
+                        34009 2770819 0       BRINTELLIX 10MG CPR 28                                                            1            1
+                        34009 3766553 7       BUSPIRONE 10MG SANDOZ CPR SECABL20                                                8            8
+                        34009 3015286 7       CACIT VIT D3 500MG/1000UI CPR 30                                                  1            1
+                          5420071703993       CANARD DE BAIN INSTAFAMOUS - ETANCHE                                              2            0
+                                  8000034     CANNE ANGLAISE ENFANT UNITE                                                       2            0
+                        34009 3009173 9       CARBOCISTEINE UPSA S/S AD200ML                                                    1            0
+                        34009 3029418 5       CATIOLANZE 50MCG/ML CY UNIDOS30                                                   1            1
+                        34009 3873645 8       CEFPODOXIME 40MG/5ML VTS N-E 100ML                                                1            1
+                        34009 3595270 7       CELLCEPT 500MG CPR 50                                                             2            2
+                          3700399100288       CHRONODORM DOUBLE ACTION CPR 15                                                  21            0
+                        34009 3841645 9       CITRAFLEET PDR/SOL BUV SACH 2                                                     1            1
+                        34009 3020642 3       CLOBETASOL 500MCG/G SUBS SHP 125ML                                                1            1
+                        34009 3420783 9       CLOMIPRAMINE 25MG VIATRIS CPR 50                                                 16            0
+                        34009 3162329 8       COLPOTROPHINE CAPS VAGINALE 20                                                    1            1
+                        34009 3615541 1       CONCERTA LP 18MG CPR 28                                                           1            1
+                        34009 3615564 0       CONCERTA LP 54MG CPR 28                                                           1            1
+                          5420071704754       CONFETI DE BAIN ROSE- PARFUM ROSE                                                 2            0
+                          5420071704761       CONFETTI DE BAIN BLEU- PARFUM MELON                                               2            0
+                          5420071704747       CONFETTI DE BAIN JAUNES-PARFUM VERVEINE                                           2            0
+                          5420071704730       CONFETTI DE BAIN ROUGES- PARFUM FRAISE                                            2            0
+                        34009 3491754 7       COTRIMOXAZOLE 800/160MG TEVA CPR10                                                4            4
+PHARMACIE AUBE ROUGE Mr JOLIVET Adrien et Mr BUDYNSKI Nicola                                              34170 CASTELNAU LE LEZ
+342030749                                                                                                 Tél :   0411751722
+500 ROUTE DE NIMES                                                                                        Fax/Télécopie :
+
+
+
+                                              Commande Grossiste  N  250358
+                                              Date:                04/12/2026
+        Page:    2                            Fournisseur:         1-OCP OCP
+
+
+                Code13Réf                                                    Nom                                          Qté            QtéR
+                        34009 3569309 9        COUMADINE 5MG CPR SECABLE 30                                                      1            1
+                        34009 3858396 0        COVERAM 10MG/10MG CPR 30                                                          1            1
+                        34009 3858433 2        COVERAM 10MG/10MG CPR 90                                                          1            1
+                        34009 3665987 2        COVERSYL 5MG CPR SEC 90                                                           5            1
+                          3770026431047        CRYO SCULPT GEL MULTI REDUC LISS CORPS                                            2            0
+                        34009 3282565 3        CUTACNYL 5% GEL TUB 40G                                                           1            1
+                        34009 3479670 8        DACUDOSES SOL LAV OPHT UNIDOSE 24                                                 3            3
+                          3551101424402        DELICAL PUREE PT POIS BOL200G4                                                    1            1
+                        34009 3016135 7        DELSTRIGO 100/300/245MG CPR FL 30                                                 2            0
+                          0386270005120        DEXCOM ONE+ CAPTEUR BT1                                                           3            0
+                        34009 3017973 4        DEXOCOL 1MG/ML COL SOL FL 6ML 1                                                  16            0
+                        34009 3013834 2        DEXTROME BGR 1,5MG/ML SP S/S 125ML                                                1            1
+                        34009 3013838 0        DEXTROME BGR 1,5MG/ML SP S/S 250ML                                                2            2
+                        34009 3253090 8        DIAZEPAM 5MG TEVA CPR 40                                                          1            0
+                        34009 3290599 7        DIFFU-K 600MG GELULE 40                                                           5            5
+                        34009 3404554 7        DILTIAZEM 60MG VIATRIS CPR 30                                                    48            0
+                        34009 2779826 9        DILTIAZEM LP 300MG VIATRIS GEL 30                                                16            0
+                        34009 3275826 5        DIPROLENE 0,05% POM TUB 15G                                                      48            0
+                        34009 3027121 6        DIPROSALIC LOT FL 30ML                                                            1            1
+                        34009 3230901 6        DIPROSONE 0,05% CR TUB 30G                                                       16            0
+                        34009 3200509 3        DIPROSTENE SER 1ML 1                                                             13            0
+                          8058040460751        DISTRI SAV LIQ HAP CHRISTMILK CHOCOLATE                                           2            0
+                                               DIVERS                                                                            6            0
+                                               DIVERS                                                                            2            0
+                        34009 3823222 6        DOMPERIDONE 10MG BGR CPR ORODISP20                                                2            2
+                        34009 3005714 8        DOMPERIDONE ZYD 10MG CPR BT20                                                     1            0
+                        34009 3762561 6        DOXAZOSINE LP 4MG VIATRIS CPR 28                                                  6            0
+                        34009 2795647 8        DULCILARMES 1,5% COL UNIDOSE 60                                                   1            1
+                        34009 3002679 3        DULOXETINE 60MG VTS GELULE 28                                                     2            2
+                        34009 3007173 1        DULOXETINE VIS 60MG GELU FL28                                                    16            0
+                        34009 3672674 1        ECONAZOLE ZYD LP 150MG OV BT1                                                     2            0
+                        34009 3431580 0        EDEX 10MCG/1ML CART 2                                                            16            0
+                        34009 3431858 0        EDEX 20MCG/1ML CART 2                                                             8            0
+                        34009 3176277 5        EFFEDERM 0,05% CR TUB 30G                                                        32            0
+                        34009 3306900 1        EFFICORT CR LIPOPHILE TUB 30G                                                    16            0
+                          3760399001398        ELHEE SUC PHYSIO 100% SILIC MEDI                                                  2            0
+                          3760399001411        ELHEE SUCETTE PHYSIOL 100%SILICO MEDICAL                                          2            0
+                          3760339073140        ELIA CULOT MENSTR FL ABOND COT BIO L N                                            1            1
+                          3760339073133        ELIA CULOT MENSTR FL ABOND COT BIO XL N                                           1            1
+                        34009 4194567 0        ELIQUIS 2,5MG CPR 60                                                              1            1
+                        34009 2678410 2        ELIQUIS 5MG CPR 60                                                                1            1
+                          8699241778384        EMBOUTS JETABLES BIORG ET FRESH                                                   2            0
+                        34009 3030878 3        EMTRICIT/TENOF.ZYD200/245 30DU                                                    1            1
+                        34009 3003792 8        ENTRESTO 97MG/103MG CPR 56                                                        1            1
+                        34009 3000122 6        ENVARSUS LP 1MG CPR 30                                                            1            1
+                        34009 3267092 5        ERYTHROGEL 4% GEL TUB 30G                                                        45            0
+                        34009 3391308 3        ESTREVA 0,1% GEL TUB 50G                                                          1            1
+                        34009 3016724 3        FEBUXOSTAT 120MG MYLAN CPR 28X1                                                   1            0
+                        34009 3010114 8        FEBUXOSTAT 120MG ZTV CPR 28                                                       1            1
+                        34009 3414742 5        FEMARA 2,5MG CPR 30                                                               1            1
+                        34009 3675945 9        FEMSEPTEVO 50MCG/7MCG/24H DISP 4                                                  1            1
+                        34009 3118794 3        FERO GRAD VIT C 500MG CPR 30                                                      2            2
+                        34009 3039698 8        FERROSTRANE 0,68% SP 125ML                                                        1            1
+                        34009 3008316 1        FIASP FLEXTOUCH 100U/ML STY 3ML5                                                  1            1
+                        34009 3642526 2        FLECAINIDE 100MG VTS CPR SEC 30                                                   1            1
+                        34009 3367037 5        FLIXOTIDE 50MCG SUSP INH PULV 120                                                 2            2
+                        34009 3780702 9        FLUCONAZOLE 150MG SANDOZ GELULE 1                                                 1            1
+                        34009 3510291 1        FLUOXETINE 20MG VIATRIS GELULE 14                                                 2            2
+PHARMACIE AUBE ROUGE Mr JOLIVET Adrien et Mr BUDYNSKI Nicola                                               34170 CASTELNAU LE LEZ
+342030749                                                                                                  Tél :   0411751722
+500 ROUTE DE NIMES                                                                                         Fax/Télécopie :
+
+
+
+                                              Commande Grossiste  N  250358
+                                              Date:                 04/12/2026
+        Page:    3                            Fournisseur:          1-OCP OCP
+
+
+                Code13Réf                                                    Nom                                           Qté            QtéR
+                        34009 3645335 7        FLUOXETINE 20MG/5ML BIOG SOL 70ML                                                 16            0
+                        34009 3017579 8        FLUTI/SALMETEROL 50/25 ZTV INH 120                                                61            0
+                        34009 3029332 4        FLUTICAS FUR TVC27,5µG/P 120P1                                                     6            0
+                        34009 3016310 8        FLUTICAS PRO TVC 125µG/D 120D1                                                     3            0
+                        34009 3016314 6        FLUTICAS PRO TVC 250µG/D 120D1                                                     3            0
+                        34009 3338685 6        FONX 1% CR TUB 15G                                                                 1            1
+                        34009 2664997 5        FORXIGA 10MG CPR 30X1                                                              2            2
+                          4051895033211        FRESUBIN 2KCAL DRINK NUTRIM P-CH ABRI 4/2                                          1            1
+                        34009 3319133 7        FUCITHALMIC 1% GEL OPHT TB 3G                                                     16            0
+                        34009 3296449 9        FURADANTINE 50MG GELULE 21                                                         2            2
+                        34009 3779113 7        GABAPENTINE 300MG VIATRIS GELULE90                                                 1            0
+                        34009 3744445 3        GABAPENTINE 300MG ZENTIVA GELULE90                                                 2            2
+                        34009 2756162 7        GANFORT 0,3MG/5MG/ML UNID 0,4ML 30                                                 1            1
+                        34009 3005620 2        GARDASIL 9 SER+2 AIG 0,5ML 1                                                    107             0
+                        34009 3009320 7        GIBITER EASYHAL 160/4,5MCG INH 1                                                   1            1
+                        34009 3248781 3        HAVLANE CPR SECABLE 20                                                             1            1
+                        34009 3377515 5        HAVRIX 1 440U/1ML AD SER 1                                                         1            1
+                        34009 3431321 9        HELIKIT 75MG PDR/SOL BUV                                                           1            1
+                          3770022237087        HOLLIS 9 MOIS GELUL 90                                                             2            0
+                          3770022237131        HOLLIS MAGNESIUM 60 GELULES                                                        2            0
+                          8032668873001        HYDRAMED NIGHT SENSITIVE                                                           1            1
+                        34010 4066958 0        HYLO CONFORT PLUS S OPHT HYDRAT FL/10ML                                            1            1
+                          4028694001499        HYLOVIS MULTI SOL OCUL 15ML                                                        1            1
+                        34009 3641432 7        IMUREL 25MG CPR 50                                                                 1            1
+                        34009 3052569 2        INDOCID 25MG GELULE 30                                                             1            1
+                        34009 3464668 3        INDOCOLLYRE 0,1% COL DOSE 20                                                       1            1
+                        34009 3696166 1        INEGY 10MG/40MG CPR 30                                                            16            0
+                        34009 3553395 1        INEXIUM 40MG CPR 28                                                                2            2
+                        34009 3020623 2        INNOVAIR NEXTHALER 100/6MCG INH 3                                                  1            1
+                        34009 2216738 1        IRBESART/HYD.TVS 150/12,5 CP30                                                     1            1
+                        34009 3017223 0        IRBESARTAN/HYD 150/12,5MG VTS CP30                                                 1            0
+                        34009 4960553 8        IZALGI 500MG/25MG GELULE 16                                                       54           20
+                        34009 2789285 1        JARDIANCE 10MG CPR 30X1                                                            2            0
+                        34009 2789291 2        JARDIANCE 25MG CPR 30X1                                                            2            0
+                          3434620000794        JELCO IV CATH CRIT G20 ROS4016                                                    10            0
+                          3760277190015        JOONE COUCH-CUL PARF T6 16-30KG BRIGIT 26                                          2            0
+                          3760277193290        JOONE COUCH-CUL PARF T6 16-30KG MALO 26                                            2            0
+                          3760303883331        JOONE COUCHE ICONIQ T1 2-4KG BRIGITTE 30                                           2            0
+                          3760303883317        JOONE COUCHE ICONIQ T3 4-8KG BRIGITTE 27                                           2            0
+                          3760303883263        JOONE COUCHES PARF T3 4-8KG MALO 27                                                2            0
+                          3760303883300        JOONE COUCHES PARF T4 7-14KG BRIGITTE 24                                           2            0
+                          3760303883256        JOONE COUCHES PARF T4 7-14KG MALO 24                                               2            0
+                          3760303883294        JOONE COUCHES PARF T5 10-18KG BRIGITTE 20                                          2            0
+                        34009 3327782 6        KALEORID LP 1 000MG CPR 30                                                        77            0
+                        34009 3324737 9        KARDEGIC 160MG SACHET 30                                                           1            1
+                        34009 3560165 0        KEPPRA 500MG CPR 60                                                                1            1
+                        34009 3026372 3        LACRYADEX 1MG/5MG POM TB10G 1                                                      1            1
+                          3701293900691        LAIT 1ER AGE POUR NOURRIS DE 0A6 M 400G                                            4            0
+                          3701293900714        LAIT 2EME AGE BIO DE 6 A12 MOIS 400G                                               2            0
+                          3701293900738        LAIT 3EME AGE BIO DE CROISS DE 10A36  M                                            2            0
+                        34009 3022503 5        LAMICTAL 100MG CPR DISPERSIBLE30                                                   1            1
+                        34009 2787091 0        LANSOPRAZOLE 15MG BIOG CPR OROD 28                                                 2            2
+                        34009 2735295 9        LANSOPRAZOLE 15MG VTS CPR OROD28                                                  10            0
+                        34009 2741841 9        LANSOPRAZOLE 30MG VTS CPR OROD28                                                  32            0
+                        34009 3772298 8        LANTUS 100U/ML SOLOSTAR STYLO 3ML5                                                 1            1
+                        34009 3528138 8        LASILIX 40MG CPR SECABLE 30                                                        2            2
+                          3760339601817        LES PETITS PRODIGES DEO LAIT VANILLE 40G                                           2            0
+                        34009 3657114 3        LEVOCARNIL 100MG/ML SOL BUV FL 10                                                  8            8
+PHARMACIE AUBE ROUGE Mr JOLIVET Adrien et Mr BUDYNSKI Nicola                                             34170 CASTELNAU LE LEZ
+342030749                                                                                                Tél :  0411751722
+500 ROUTE DE NIMES                                                                                       Fax/Télécopie :
+
+
+
+                                             Commande Grossiste  N  250358
+                                             Date:                04/12/2026
+        Page:    4                           Fournisseur:         1-OCP OCP
+
+
+                Code13Réf                                                   Nom                                         Qté            QtéR
+                        34009 3014595 1       LEVOFREE 0,05% COL FL 5ML                                                        1             1
+                        34009 3913132 0       LEVOFREE 0,05% COL UNIDOSE 30                                                   93             0
+                        34009 3012142 9       LEVOTHYROX 100MCG CPR SECABLE 90                                                 1             1
+                        34009 3012146 7       LEVOTHYROX 150MCG CPR SECABLE 90                                                 1             1
+                        34009 3012150 4       LEVOTHYROX 175MCG CPR SECABLE 90                                                 1             1
+                        34009 3006555 6       LEVOTHYROX 25MCG CPR SECABLE 30                                                  1             1
+                        34009 3006566 2       LEVOTHYROX 50MCG CPR SECABLE 30                                                  1             1
+                          8058040457898       LIP GLOSS BREAK CLUB SAV EXPRESSO                                                2             0
+                        34009 3385124 8       LOCATOP 0,1% CR TUB 30G                                                          1             1
+                        34009 3218969 4       LOCOID 0,1% CR TUB 30G                                                           1             1
+                        34009 2756713 1       LORMETAZEPAM 2MG ARROW CPR SEC14                                                 1             1
+                          3760378511047       LSL HYALU FUSION MASK 300ML                                                      2             0
+                        34009 3011977 8       L-THYROXIN 50MCG HENN CPR SEC 100                                                1             1
+                        34009 3026414 0       LUZADEL 266MCG CAPS MOL BT3                                                      1             1
+                        34009 3027060 8       MACROGOL 4000 ZYD 10G BUV S.20                                                   2             0
+                          8004395111701       MARVIS DENT MEN FORTE TB85ML1                                                    2             0
+                          8004395112807       MARVIS DENTIFRICE GARDEN ROSE 75 ML                                              2             0
+                          8004395111367       MARVIS MENTHE CANNELLE ROUGE 25ML                                                2             0
+                        34009 3616279 2       MESTINON 60MG CPR 20                                                             6             6
+                        34009 3027377 7       METHOCARBAMOL ARW 500MG CPR 20                                                   2             2
+                        34009 2800130 6       METHYLPHENIDATE LP 18MG VTS CPR28                                                1             1
+                        34009 2800153 5       METHYLPHENIDATE LP 36MG VTS CPR28                                                1             1
+                        34009 3024847 8       METOPIMAZINE 7,5MG VENI CPR ORO 16                                               1             1
+                        34009 3018837 8       METRONIDAZOLE 500MG ARW CPR SEC 14                                               3             3
+                        34009 3018836 1       METRONIDAZOLE 500MG ARW CPR SEC 4                                                4             4
+                        34009 3777686 8       MICARDISPLUS 80/12,5MG CPR 30X1                                                  1             1
+                        34009 3220073 3       MICROVAL CPR 3X28                                                               16             0
+                          3770008157842       MILICAL DRAINEUR AGRUMES 500ML                                                   2             0
+                                              MINI MARVIS 25 ML                                                                2             0
+                        34009 3392928 2       MIRENA 52MG 20MCG/24H DIU                                                       10             2
+                        34009 3636684 8       MONOSEPT 0,025% COL UNIDOSE 30                                                   1             1
+                        34009 3023825 7       MOVIPREP ORANGE SACHET 2+2                                                      32             0
+                        34009 3788164 7       MOVIPREP SACHET 2+2                                                             16             0
+                          3760333692484       MUSC INTIME LA PRECIEUSE PARF CORPS 120ML                                        2             0
+                          3760333693726       MUSC INTIME LAIT CORPS SPR MUSC BLA 200ML                                        2             0
+                        34009 3432616 5       MYDRIATICUM 2MG/0,4ML COL DOSE 1                                                77             0
+                        34009 3397883 9       MYDRIATICUM 2MG/0,4ML COL DOSE 20                                               16             0
+                        34009 3630871 8       MYFORTIC 180MG CPR 120                                                           1             1
+                        34009 3356358 5       NAABAK 4,9% COL 10ML                                                             2             0
+                          3770043569013       NAILS STICKERS AUTOCOLLANTS POUR ONGLES                                          4             0
+                        34009 4997415 3       NAPROXENE SODIQUE 550MG EG CPR S16                                               1             1
+                        34009 3587655 3       NEFOPAM 20MG/2ML VTS AMP IM-IV 5                                                 1             1
+                        34009 3025251 2       NEFOPAM PAN 30MG CPR BT30                                                        3             3
+                        34009 3611106 6       NEO-MERCAZOLE 5MG CPR 50                                                         1             0
+                        34009 3217214 6       NEOSYNEPHRINE 10% FAURE COL 5ML                                                 16             0
+                        34009 3217208 5       NEOSYNEPHRINE 5% FAURE COL 5ML                                                  16             0
+                        34009 3222356 5       NERISONE POM TUB 30G                                                             1             1
+                        34009 3515443 9       NEXPLANON 68MG IMPLANT SC 1                                                      1             0
+                        34009 3007507 4       NORDIMET 22,5MG INJ STYLO 4 +N                                                   1             1
+                        34009 3552740 0       NOVORAPID FLEXPEN 100U/ML STY 3ML5                                               1             0
+                          4008600434245       NUK BIB PERFECT MATCH PP 260ML                                                   2             0
+                          4008600421481       NUK GOUPILLON 2EN1 EMB EPONGE                                                    2             0
+                          4008600371427       NUK SUCET SPACE 6-18M NUIT FILLE 2                                               2             0
+                          4008600401681       NUK SUCET STARLIGHT 0-6M GARCON 2                                                2             0
+                          4008600446453       NUK TASSE APPRENT PAIL PERF M 260ML BL8M+                                        2             0
+                        34009 3006022 3       OMEPRAZOLE 20MG VTS GELULE 14                                                    3             3
+                        34009 2217904 9       OPTILOVA 20MCG/100MCG CPR 3X28                                                   1             1
+                        34009 3322916 0       OROCAL 500MG CPR 60                                                              1             1
+PHARMACIE AUBE ROUGE Mr JOLIVET Adrien et Mr BUDYNSKI Nicola                                              34170 CASTELNAU LE LEZ
+342030749                                                                                                 Tél :  0411751722
+500 ROUTE DE NIMES                                                                                        Fax/Télécopie :
+
+
+
+                                              Commande Grossiste  N  250358
+                                              Date:                04/12/2026
+        Page:    5                            Fournisseur:         1-OCP OCP
+
+
+                Code13Réf                                                   Nom                                          Qté            QtéR
+                        34009 3030747 2       OXAZEPAM VIA 10MG CPR BT30                                                        1            1
+                        34009 3030749 6       OXAZEPAM VIA 50MG CPR BT20                                                        1            1
+                        34009 3804213 9       OXYNORMORO 5MG CPR OROD 14                                                        3            3
+                          3770032468280       PAALM BAUME FONDANT DEO CANDY SWEET                                               2            0
+                        34009 3032283 3       PALIPERIDONE VIA 75MG INJ SRG1                                                    1            0
+                        34009 3932081 6       PANTOPRAZOLE VIS 20MG CPR BT28                                                    1            1
+                        34009 3930774 9       PANTOPRAZOLE VIS 40MG CPR BT28                                                    3            3
+                                10000497      PAQUET MOUCHOIR UNITE                                                             2            0
+                        34009 3638192 6       PARACETAMOL 1G EG CPR 8                                                           3            3
+                        34009 2783986 3       PERINDOPRIL ARG 2,5MG BIOG CPR 90                                                 1            1
+                        34009 3025821 7       PERINDOPRIL ARGI.EG 2,5MG CP90                                                    2            2
+                        34009 2794292 1       PERINDOPRIL TOS 2,5MG TEVA CPR 30                                                 1            1
+                        34009 2794323 2       PERINDOPRIL TOSI.TVS 2,5MG30X3                                                    8            0
+                        34009 3722432 1       PERMIXON 160MG GELULE 180                                                         1            1
+                        34009 3697088 5       PHLOROGLUCINOL 80MG VTS CPR OROD10                                                6            2
+                        34009 3697148 6       PHLOROGLUCINOL TVS 80MG C.D 10                                                    4            4
+                        34009 3644146 0       PLAQUENIL 200MG CPR 30                                                            3            3
+                        34009 3012467 3       PLENVU BUV PDR SACH 3                                                             2            0
+                        34009 3001822 4       PREGABALINE 200MG MYLAN GEL 84X1                                                  1            1
+                                10000190      PRESERVATIFS DISTRIBUTEUR MANIX                                                   2            0
+                        34009 3348413 2       PREVISCAN 20MG CPR SECABLE 30X1                                                   1            1
+                        34009 3086166 0       PRIMPERAN 10MG/2ML AMP IM-IV 12                                                   4            0
+                          3701427900450       PROBIOLOG FORT GELULE 30X2                                                        2            0
+                        34009 3581138 7       PROGESTAN GE 100MG CAPS 90                                                        2            2
+                        34009 3620849 0       PROGESTAN GE 200MG CAPS 15                                                        2            2
+                        34009 3466667 4       PROVAMES 1MG CPR 30                                                               1            1
+                        34009 2180420 1       PYLERA 140MG/125MG/125MG GEL 120                                                 16            0
+                        34009 3909490 8       QLAIRA CPR PEL 3X28                                                               1            1
+                        34009 4972616 5       QUASYM LP 10MG GELULE LM 28                                                       2            0
+                        34009 4972674 5       QUASYM LP 30MG GELULE LM 28                                                       2            0
+                        34009 3001036 5       QUETIAPINE LP 400MG VTS CPR 30X1                                                  1            1
+                        34009 3025042 6       QUVIVIQ 50MG CPR BT30                                                            17            0
+                        34009 3516069 0       QVAR 100MCG/DOSE AUTOHALER 200                                                    2            2
+                        34009 3379626 6       REFRESH COL UNIDOSE 0,4ML 90                                                      1            1
+                        34009 2761996 0       RELVAR ELLIPTA 92/22MCG PDR INH 30                                                2            2
+                        34009 3002858 2       REPATHA 140MG SOL SC STYLO 1                                                      8            0
+                        34009 3687374 2       REPEVAX SER+1AIG 0,5ML 1                                                          1            1
+                          3770018642451       RESPIRE DEO STICK CARTON FL COTON 50G                                             2            0
+                          3760368742772       RESPIRE DEO STICK VANILLE TONKA 50G                                               2            0
+                          3760368743168       RESPIRE RECH DEO MENTHE EUCALYPTUS 50G                                            2            0
+                        34009 3707125 3       RHINOMAXIL 100MCG/D PULV 120                                                      4            4
+                        34009 3024033 5       RIVASTIGMINE 4,6MG/24H VTS DISP 30                                                2            0
+                        34009 3170524 6       RIVOTRIL 2,5MG/ML SOL BUV 20ML                                                    2            2
+                          8059307161046       ROSEBAIE MASQUE KERATINE / AMLA                                                   2            0
+                          8059307160612       ROSEBAIE MASQUE KERATINE CAVIAR                                                   2            0
+                        34009 3005381 2       ROSUVASTATINE VIS 10MG CPR B30                                                    1            1
+                        34009 3032593 3       ROSUVASTATINE ZEN 5MG CPR BT90                                                    2            2
+                        34009 3024059 5       RYALTRIS 25/600MCG/DOSE PULV 240                                                  1            1
+                                              SAC EN PAPIER PM                                                                  1            0
+                                              SAC PLASTIQUE PETIT ET GRAND                                                      2            0
+                        34009 3137538 8       SANMIGRAN 0,5MG CPR 50                                                            2            2
+                          0642968328583       SECRET LOLY BOOST CURL GELEE 250ML                                                2            0
+                          0660042907875       SECRET LOLY KURL NECTAR 250ML                                                     2            0
+                          0642968328743       SECRET LOLY PERFECT CLEAN SH 250ML                                                2            0
+                          0642968328620       SECRET LOLY PINK PARAD AP/SH 250ML                                                2            0
+                          0659436978799       SECRET LOLY REPAIR TIME MASQ 230ML                                                2            0
+                          0642968328521       SECRET LOLY SMOOTH ANANAS 250ML                                                   2            0
+                          0642968328545       SECRET LOLY SMOOTH LITCH/MUR 250ML                                                2            0
+PHARMACIE AUBE ROUGE Mr JOLIVET Adrien et Mr BUDYNSKI Nicola                                              34170 CASTELNAU LE LEZ
+342030749                                                                                                 Tél :   0411751722
+500 ROUTE DE NIMES                                                                                        Fax/Télécopie :
+
+
+
+                                              Commande Grossiste  N  250358
+                                              Date:                04/12/2026
+        Page:    6                            Fournisseur:         1-OCP OCP
+
+
+                Code13Réf                                                    Nom                                          Qté            QtéR
+                          0660042907882        SECRET LOLY SUNSHINE CLEAN SH200ML                                                2            0
+                        34009 3404703 9        SECTRAL 200MG CPR 30                                                              2            2
+                          8436559475327        SELS DE BAINS POKHARA                                                             2            0
+                          0382903059591        SERINGUE 10ML LUER-LOCK                                                           2            0
+                          0382903077366        SERINGUE BD EMERALD 10ML                                                          2            0
+                          0382903077311        SERINGUE BD EMERALD 5ML                                                           2            0
+                          0382900839011        SERINGUE INSULINE 0.3ML SACHET                                                    2            0
+                          3665678001727        SHOKO DELICE BLANC PISTACHE                                                       2            0
+                        34009 2180325 9        SILDENAFIL ACC 100MG CPR BT12                                                     1            1
+                        34009 2180319 8        SILDENAFIL ACC 100MG CPR BT8                                                      1            0
+                        34009 3332369 1        SKENAN LP 30MG GELULE 14                                                          4            4
+                        34009 3016226 2        SLENYTO 1MG CPR LP 60                                                             2            2
+                        34009 3493670 8        SOLUPRED ORODISP 5MG CPR 30                                                       1            1
+                        34009 3600516 7        SPAGULAX PDR EFFERV S/S SACHET 20                                                 2            2
+                        34009 3625137 3        SPIFEN 400MG CPR 20                                                               2            2
+                        34009 3671427 4        SPIRAM/MET 1,5MUI/250MG VTS CPR10                                                 4            4
+                        34009 3192750 1        STAGID 700MG CPR SECABLE 30                                                       2            2
+                        34009 3138414 4        STERDEX POM OPHT UNIDOSE 12                                                       1            1
+                          4015953723155        SUCETTE EFFERV HAPPY HOLLIDAYS  WHITE TEA                                         2            0
+                        34009 3565843 2        SYMBICORT TURBUH 200/6MCG INH 120                                                 1            1
+                        34009 3599730 2        SYMBICORT TURBUH 400/12MCG INH 60                                                 2            2
+                        34009 3006515 0        TADALAFIL ACC 20MG CPR BT4                                                        9            0
+                        34009 2802577 7        TARDYFERON 50MG CPR 30                                                            3            0
+                        34009 3521142 2        TIORFAN 30MG ENFANT SACHET 30                                                   61             0
+                        34009 3016710 6        TIOTROPIUM 18MCG VTS PDR INH GEL30                                              16             0
+                        34009 3533406 0        TOBRABACT 0,3% COL FL 5ML                                                         9            0
+                        34009 3442997 2        TOBRADEX COL 5ML                                                                  1            1
+                        34009 3280537 2        TOBREX 0,3% POM OPHT TUB 5G                                                       1            1
+                        34009 3015150 1        TODEXAL GE COL 5ML                                                              16             0
+                        34009 3396530 3        TOLEXINE GE 50MG CPR 28                                                           1            1
+                        34009 3001667 1        TOUJEO SOLOSTAR 300U/ML STYL1,5ML3                                                2            2
+                        34009 3442402 1        TRANSIPEG 5,9G SACHET 20                                                          3            3
+                        34009 2685798 1        TRESIBA FLEXTOUCH 200U/ML STY3ML3                                                 2            2
+                        34009 3016388 7        TWICOR 10MG/10MG COMPRIME 30                                                      1            1
+                        34009 3760740 7        ULTRALEVURE 200MG GELU 30                                                         1            1
+                          3546890039975        URGOSTART PLUS BORDER 8X8CM 16                                                    1            1
+                        34009 3023494 5        UVECAPS 20 000UI CAPSULE MOLLE 4                                                  1            1
+                        34009 3023498 3        UVEDOSE 50 000U CAPSULE MOLLE 4                                                   4            4
+                        34009 3029511 3        VARENICLINE TVC 1MG CPR BT28                                                      6            0
+                        34009 3007978 2        VAXELIS INJ SRG0,5ML 1 +1AIG                                                    58             0
+                        34009 3024437 1        VAXNEUVANCE SUSP INJ SER 0,5ML 1                                               107             0
+                        34009 3443873 8        VENTOLINE 100MCG/DOSE INHAL 200                                                   9            9
+                        34009 2697784 9        VICTAN 2MG CPR SECABLE 30                                                       16             0
+                          4028694001390        VISMED GTT OCUL LUBR UNID20 T                                                     1            1
+                        34009 3114945 3        VOGALENE 10MG/1ML AMP IM-IV 10                                                    2            0
+                        34009 3205441 1        VOGALENE 15MG GELULE 20                                                           1            1
+                        34009 3264449 0        XANAX 0,25MG CPR SECABLE 30                                                     16             0
+                        34009 3008145 7        XIMEPEG PDR POUR SOL BUV 4+4 SAC                                                  1            1
+                        34009 3413613 9        XOLAAM CPR 40                                                                     1            1
+                        34009 2198265 7        ZOLMITRIPTAN 2,5MG VTS CPR 12                                                   16             0
+                        34009 2197478 2        ZOLMITRIPTAN 2,5MG VTS CPR ORO12X1                                             112             0
+                        34009 2197449 2        ZOLMITRIPTAN 2,5MG VTS CPR ORO6X1                                               16             0
+                        34009 3533665 1        ZOMIGORO 2,5MG CPR DISPERSIBLE 12                                                 8            0
+                        34009 3535836 3        ZYMAD 10 000UI/ML SOL BUV 10ML                                                    5            5
+                                  Qté: 344                                                                                   2632           318

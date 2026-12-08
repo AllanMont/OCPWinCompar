@@ -1,0 +1,550 @@
+                                                                                                                                                                                                                             Page 1 / 13
+Livraison du 05/12/2026 Matin                                                                                                                                                                       Imprimé le 05/12/2026 09:59
+
+Types :     S Stupéfiant      ❄  Froid      € Produit cher      NR   Non remboursé
+
+OCP       9 Caisses                                                                                                                                                                                              1 Facture rectifiée
+
+
+
+
+ N° Caisse : 140905      Ticket adresse : 5851 001     N° ordre : 8112115851       Date de facturation : 04/12/2026                                                                                                    Aucun écart
+
+          RÉFÉRENCE                                                                                                                  QUANTITÉ    QUANTITÉ   QUANTITÉ         PRIX           PRIX          PRIX
+         COMMANDE              CANAL      CODE PRODUIT                            PRODUIT                         SÉPARATEUR  TYPE   ATTENDUE     LIVRÉE     FACTURÉE    PHARMACIEN       UNITAIRE      UNITAIRE        CONTRÔLE
+                                                                                                                                                                                          ATTENDU       FACTURÉ
+ 250397                        PML     3400930152867        CACIT VIT D3 500/1000 CPR BT30                        —           —      1           1           1          4.81 €          4.70 €        4.70 €           Aucun écart
+
+ 250370                        PML     3400936659872        COVERSYL 5MG CPR PEL 90                               —           —      1           1           1          9.62 €          9.40 €        9.40 €           Aucun écart
+
+ 250411                        PML     3400938232226        DOMPERIDONE BIOG 10MG CPR OR20                        —           —      2           2           2          0.98 €          0.96 €        0.96 €           Aucun écart
+
+ 250397                        PML     3400927956478        DULCILARMES COLLY 1,5% DOSE 60                        —           —      1           1           1          5.00 €          4.88 €        4.88 €           Aucun écart
+
+ 250397                        PML     3400941945670        ELIQUIS 2,5MG CPR BT 60                               —           —      1           1           1          25.98 €         25.37 €       25.37 €          Aucun écart
+
+ 250397                        PML     3400931187943        FEROGRAD VITAM C 500 CPR 30                           —           —      2           2           2          2.10 €          2.06 €        2.06 €           Aucun écart
+
+ 250404                        PML     4051895033211        FRESUBIN 2KCAL ABR/PE200MLX4 T                        —           —      1           1           1          7.26 €          —             7.26 €           Aucun écart
+
+ 250397                        PML     3400927561627        GANFORT COLLY SOL 0,3MG BT 30                         —           —      1           1           1          7.70 €          7.52 €        7.52 €           Aucun écart
+
+ 250404                        PML     4028694001499        HYLOVIS MULTI GTT OCUL 15ML T                         —           ?      1           1           1          9.47 €          —             9.47 €           Aucun écart
+
+ 250371                        PML     3400927870910        LANSOPRAZOLE BIOG 15MG CPR 28                         —           —      2           2           2          3.37 €          2.70 €        2.70 €           Aucun écart
+
+ 250397                        PML     3400930264140        LUZADEL 266MCG CAPS MOL BT3                           —           —      1           1           1          2.79 €          2.73 €        2.73 €           Aucun écart
+
+ 250398                        PML     3400930248478        METOPIMAZINE VENI7MG5 CPR BT16                        —           —      1           1           1          1.33 €          1.30 €        1.30 €           Aucun écart
+
+ 250397                        PML     3400932223565        NERISONE POM T 30G                                    —           —      1           1           1          2.11 €          2.06 €        2.06 €           Aucun écart
+
+ 250397                        PML     3400922179049        OPTILOVA 20MCG/100MCG CPR 3X28                        —           —      1           1           1          3.41 €          3.33 €        3.33 €           Aucun écart
+
+ 250398                        PML     3400939307749        PANTOPRAZOLE VIAT 40MG CPR28                          —           —      3           3           3          2.72 €          2.12 €        2.12 €           Aucun écart
+
+ 250359                        PML     3400936971486        PHLOROGLUC TEVA 80MG CPR 10                           —           —      4           4           4          1.01 €          0.99 €        0.99 €           Aucun écart
+
+ 250358                        PML     3400936970885        PHLOROGLUC VIAT 80MG CPR 10                           —           —      2           2           2          1.01 €          0.96 €        0.96 €           Aucun écart
+
+ 250397                        PML     3400936441460        PLAQUENIL 200MG CPR DRG 30                            —           —      2           2           2          3.08 €          3.01 €        3.01 €           Aucun écart
+
+ 250404                        PML     3400939094908        QLAIRA CPR PEL 3X28                                   —           NR     1           1           1          31.88 €         28.05 €       28.05 €          Aucun écart
+
+ 250409                        PML     3400933796266        REFRESH COLLY 04ML UNID BT90                          —           —      1           1           1          7.13 €          6.96 €        6.96 €           Aucun écart
+
+ 250397                        PML     3400927619960        RELVAR ELL 92/22MCG PDR INH30                         —           —      1           1           1          26.06 €         25.45 €       25.45 €          Aucun écart
+
+ 250409                        PML     3400927619960        RELVAR ELL 92/22MCG PDR INH30                         —           —      1           1           1          26.06 €         25.45 €       25.45 €          Aucun écart
+                                                                                                                                                                                                                                 Page 2 / 13
+Livraison du 05/12/2026 Matin                                                                                                                                                                          Imprimé le 05/12/2026 09:59
+
+Types :     S Stupéfiant       ❄  Froid     €  Produit cher      NR   Non remboursé
+
+
+ N° Caisse : 140905      Ticket adresse : 5851 001      N° ordre : 8112115851        Date de facturation : 04/12/2026                                                                                                      Aucun écart
+
+          RÉFÉRENCE                                                                                                                     QUANTITÉ    QUANTITÉ   QUANTITÉ         PRIX           PRIX          PRIX
+         COMMANDE              CANAL      CODE PRODUIT                             PRODUIT                          SÉPARATEUR   TYPE   ATTENDUE     LIVRÉE     FACTURÉE    PHARMACIEN       UNITAIRE      UNITAIRE         CONTRÔLE
+                                                                                                                                                                                             ATTENDU        FACTURÉ
+ 250398                         PML     3400936714274        SPIRAM MET 1,5MUI/250 VIAT 10                          —            —      4           4          4           4.24 €           3.61 €        3.61 €           Aucun écart
+
+ 250397                         PML     3400931384144        STERDEX POM OPHT CAPS STER 12                          —            —      1           1          1           1.91 €           1.87 €        1.87 €           Aucun écart
+
+ 250397                         PML     3400932805372        TOBREX POM OPHT T 5G                                   —            —      1           1          1           2.18 €           2.13 €        2.13 €           Aucun écart
+
+ 250397                         PML     3400930234983        UVEDOSE 50MIL UI CAPS MOL BT 4                         —            —      4           4          4           3.62 €           3.54 €        3.54 €           Aucun écart
+
+ 250397                         PML     3400934136139        XOLAAM CPR CROQ SUCER BT 40                            —            —      1           1          1           1.68 €           1.65 €        1.65 €           Aucun écart
+
+ 250397                         PML     3400935358363        ZYMAD 10MIL UI GTT BUV 10ML                            —            —      5           5          5           1.71 €           1.67 €        1.67 €           Aucun écart
+                                                                                                                                                                                                                            Page 3 / 13
+Livraison du 05/12/2026 Matin                                                                                                                                                                      Imprimé le 05/12/2026 09:59
+
+Types :     S Stupéfiant      ❄  Froid     €  Produit cher      NR  Non remboursé
+
+
+ N° Caisse : 811446      Ticket adresse : 5851 003     N° ordre : 8112115851       Date de facturation : 04/12/2026                                                                                                   Aucun écart
+
+          RÉFÉRENCE                                                                                                                  QUANTITÉ    QUANTITÉ   QUANTITÉ        PRIX           PRIX          PRIX
+         COMMANDE              CANAL      CODE PRODUIT                            PRODUIT                        SÉPARATEUR   TYPE   ATTENDUE     LIVRÉE    FACTURÉE    PHARMACIEN       UNITAIRE      UNITAIRE         CONTRÔLE
+                                                                                                                                                                                         ATTENDU       FACTURÉ
+ 250398                        PML     3400930010662        AMOXICILLINE VIAT1G CPR DISP 6                        —           —      4           4          4           1.51 €          1.44 €        1.44 €          Aucun écart
+
+ 250397                        PML     3400934796708        DACUDOSES SOL OPHT UNID10ML 24                        —           —      2           2          2           2.28 €          2.23 €        2.23 €          Aucun écart
+
+ 250409                        PML     3400934796708        DACUDOSES SOL OPHT UNID10ML 24                        —           —      1           1          1           2.28 €          2.23 €        2.23 €          Aucun écart
+
+ 250398                        PML     3400930138342        DEXTROM BIOG 1MG5/1ML SOL125ML                        —           —      1           1          1           1.21 €          1.19 €        1.19 €          Aucun écart
+
+ 250411                        PML     3400930138380        DEXTROM BIOG 1MG5/1ML SOL250ML                        —           —      1           1          1           1.50 €          1.47 €        1.47 €          Aucun écart
+
+ 250397                        PML     3400930396988        FERROSTRANE ENF/AD SIR FL125ML                        —           —      1           1          1           2.19 €          2.14 €        2.14 €          Aucun écart
+
+ 250397                        PML     3400949605538        IZALGI 500MG/25MG GELU BT 16                          —           —      4           4          4           1.43 €          1.40 €        1.40 €          Aucun écart
+
+ 250402                        PML     3400949605538        IZALGI 500MG/25MG GELU BT 16                          —           —      16          16         16          1.43 €          1.40 €        1.40 €          Aucun écart
+
+ 250398                        PML     3400930188361        METRONIDAZOLE ARRO 500MG CPR 4                        —           —      3           3          3           1.31 €          1.25 €        1.25 €          Aucun écart
+
+ 250411                        PML     3400930188361        METRONIDAZOLE ARRO 500MG CPR 4                        —           —      1           1          1           1.31 €          1.25 €        1.25 €          Aucun écart
+
+ 250370                        PML     3400933929282        MIRENA 52MG DISP INTRA UTERIN                         —           —      2           2          2           76.31 €         74.53 €       74.53 €         Aucun écart
+
+ 250398                        PML     3400930307472        OXAZEPAM VIAT 10MG CPR BT30                           —           —      1           1          1           0.60 €          0.57 €        0.57 €          Aucun écart
+
+ 250398                        PML     3400930307496        OXAZEPAM VIAT 50MG CPR BT20                           —           —      1           1          1           1.00 €          0.95 €        0.95 €          Aucun écart
+
+ 250398                        PML     3400927839863        PERINDOPRIL ARG BIOG2MG5 CPR90                        —           —      1           1          1           9.01 €          7.21 €        7.21 €          Aucun écart
+
+ 250397                        PML     3400934666674        PROVAMES 1MG CPR 30                                   —           —      1           1          1           1.58 €          1.55 €        1.55 €          Aucun écart
+
+ 250397                        PML     3400934047039        SECTRAL 200MG CPR 30                                  —           —      2           2          2           4.09 €          4.00 €        4.00 €          Aucun écart
+
+ 250397                        PML     3400930081457        XIMEPEG PDR SOL BUV SAC8                              —           —      1           1          1           6.74 €          6.58 €        6.58 €          Aucun écart
+                                                                                                                                                                                                                            Page 4 / 13
+Livraison du 05/12/2026 Matin                                                                                                                                                                      Imprimé le 05/12/2026 09:59
+
+Types :     S Stupéfiant      ❄  Froid     €  Produit cher      NR  Non remboursé
+
+
+ N° Caisse : 513741      Ticket adresse : 5851 002     N° ordre : 8112115851       Date de facturation : 04/12/2026                                                                                                   Aucun écart
+
+          RÉFÉRENCE                                                                                                                  QUANTITÉ   QUANTITÉ    QUANTITÉ        PRIX           PRIX          PRIX
+         COMMANDE              CANAL     CODE PRODUIT                            PRODUIT                         SÉPARATEUR   TYPE   ATTENDUE     LIVRÉE    FACTURÉE    PHARMACIEN       UNITAIRE      UNITAIRE        CONTRÔLE
+                                                                                                                                                                                         ATTENDU       FACTURÉ
+ 250370                        PML     3400934060335        AIROMIR AUTOHALER 100MCG D 200                        —           —      3          3           3          6.96 €          6.80 €        6.80 €           Aucun écart
+
+ 250397                        PML     3400932676729        ANTADYS 100MG CPR 15                                  —           —      1          1           1          2.22 €          2.17 €        2.17 €           Aucun écart
+
+ 250397                        PML     3400930230008        ASPIR BAYE PROT100MG CPR 30                           —           —      2          2           2          1.68 €          1.65 €        1.65 €           Aucun écart
+
+ 250409                        PML     3400930230008        ASPIR BAYE PROT100MG CPR 30                           —           —      1          1           1          1.68 €          1.65 €        1.65 €           Aucun écart
+
+ 250409                        PML     3400935952707        CELLCEPT 500MG CPR BT/50                              —           —      2          2           2          46.66 €         —             46.66 €          Aucun écart
+
+ 250397                        PML     3400932905997        DIFFU K GELU BT/40                                    —           —      1          1           1          1.82 €          1.78 €        1.78 €           Aucun écart
+
+ 250409                        PML     3400932905997        DIFFU K GELU BT/40                                    —           —      1          1           1          1.82 €          1.78 €        1.78 €           Aucun écart
+
+ 250397                        PML     3400926784102        ELIQUIS 5MG CPR BT 60                                 —           —      1          1           1          25.98 €         25.37 €       25.37 €          Aucun écart
+
+ 250409                        PML     3400933913083        ESTREVA GEL TRANSDERM T 50G                           —           —      1          1           1          4.64 €          4.53 €        4.53 €           Aucun écart
+
+ 250397                        PML     3400933670375        FLIXOTIDE 50MCG SUSP INH BUC                          —           —      2          2           2          5.35 €          5.23 €        5.23 €           Aucun écart
+
+ 250404                        PML     8032668873001        HYDRAMED NIGHT POM OPHT T5G T                         —           —      1          1           1          4.32 €          3.80 €        3.80 €           Aucun écart
+
+ 250397                        PML     3400935533951        INEXIUM 40MG CPR BT/28                                —           —      1          1           1          5.69 €          5.56 €        5.56 €           Aucun écart
+
+ 250409                        PML     3400933247379        KARDEGIC 160MG PDR AD SAC 30                          —           —      1          1           1          1.47 €          1.44 €        1.44 €           Aucun écart
+
+ 250409                        PML     3400932189694        LOCOID 0,1% CR T 30G                                  —           —      1          1           1          2.35 €          2.30 €        2.30 €           Aucun écart
+
+ 250398                        PML     3400927567131        LORMETAZEPAM ARRO 2MG CPR BT14                        —           —      1          1           1          1.23 €          —             1.23 €           Aucun écart
+
+ 250409                        PML     3400936162792        MESTINON CPR DRG 60MG 20                              —           —      6          6           6          4.10 €          4.01 €        4.01 €           Aucun écart
+
+ 250398                        PML     3400930188378        METRONIDAZOLE ARRO 500MG CPR14                        —           —      1          1           1          2.31 €          2.20 €        2.20 €           Aucun écart
+
+ 250411                        PML     3400930188378        METRONIDAZOLE ARRO 500MG CPR14                        —           —      2          2           2          2.31 €          2.20 €        2.20 €           Aucun écart
+
+ 250358                        PML     3400949974153        NAPROXENE SOD EG 550MG CPR16                          —           —      1          1           1          1.64 €          1.56 €        1.56 €           Aucun écart
+
+ 250403                        PML     3400935876553        NEFOPAM VIAT 20MG/2ML INJ 5                           —           —      1          1           1          2.04 €          1.94 €        1.94 €           Aucun écart
+
+ 250398                        PML     3400939320816        PANTOPRAZOLE VIAT 20MG CPR 28                         —           —      1          1           1          2.72 €          2.12 €        2.12 €           Aucun écart
+
+ 250411                        PML     3400935811387        PROGESTAN GE 100MG CAPS BT 90                         —           —      1          1           1          9.90 €          —             9.90 €           Aucun écart
+
+ 250397                        PML     3400937071253        RHINOMAXIL SUSP PULV NAS D120                         —           —      1          1           1          5.10 €          4.98 €        4.98 €           Aucun écart
+
+ 250409                        PML     3400937071253        RHINOMAXIL SUSP PULV NAS D120                         —           —      1          1           1          5.10 €          4.98 €        4.98 €           Aucun écart
+                                                                                                                                                                                                                               Page 5 / 13
+Livraison du 05/12/2026 Matin                                                                                                                                                                        Imprimé le 05/12/2026 09:59
+
+Types :     S Stupéfiant      ❄   Froid     € Produit cher       NR  Non remboursé
+
+
+ N° Caisse : 513741      Ticket adresse : 5851 002      N° ordre : 8112115851       Date de facturation : 04/12/2026                                                                                                     Aucun écart
+
+          RÉFÉRENCE                                                                                                                    QUANTITÉ   QUANTITÉ    QUANTITÉ        PRIX            PRIX          PRIX
+         COMMANDE              CANAL      CODE PRODUIT                             PRODUIT                         SÉPARATEUR   TYPE  ATTENDUE      LIVRÉE    FACTURÉE    PHARMACIEN        UNITAIRE      UNITAIRE        CONTRÔLE
+                                                                                                                                                                                            ATTENDU       FACTURÉ
+ 250397                        PML      3400931705246        RIVOTRIL GTT BUV/20ML                                 —            —      2          2           2           1.39 €          1.36 €        1.36 €           Aucun écart
+
+ 250397                        PML      3400930240595        RYALTRIS 25MCG/600MCG/D FL30ML                        —            —      1          1           1           9.35 €          9.13 €        9.13 €           Aucun écart
+
+ 250397                        PML      3400936251373        SPIFEN 400MG CPR BT 20                                —            —      2          2           2           1.74 €          1.70 €        1.70 €           Aucun écart
+
+ 250397                        PML      3400931927501        STAGID CPR SEC 30                                     —            —      1          1           1           1.94 €          1.90 €        1.90 €           Aucun écart
+
+ 250397                        PML      3400935997302        SYMBICORT 400MCG12 TURBUH D/60                        —            —      1          1           1           26.30 €         —             26.30 €          Aucun écart
+
+ 250397                        PML      3400934424021        TRANSIPEG 5G9PDR SOL BUV SAC20                        —            —      1          1           1           2.48 €          2.43 €        2.43 €           Aucun écart
+
+ 250397                        PML      3400934438738        VENTOLINE 100MCG AERO DOSE 200                        —            —      7          7           7           3.24 €          3.17 €        3.17 €           Aucun écart
+
+ 250404                        PML      4028694001390        VISMED GTT OCUL LUBR UNID20 T                         —            —      1          1           1           6.71 €          —             6.71 €           Aucun écart
+                                                                                                                                                                                                                             Page 6 / 13
+Livraison du 05/12/2026 Matin                                                                                                                                                                      Imprimé le 05/12/2026 09:59
+
+Types :     S Stupéfiant      ❄  Froid      € Produit cher      NR   Non remboursé
+
+
+ N° Caisse : 269785      Ticket adresse : 5938 001     N° ordre : 8112115938       Date de facturation : 04/12/2026                                                                                             Factures rectifiées
+                                                                                                                                                                                                                      1 ligne
+
+          RÉFÉRENCE                                                                                                                  QUANTITÉ    QUANTITÉ   QUANTITÉ         PRIX           PRIX          PRIX
+         COMMANDE              CANAL      CODE PRODUIT                            PRODUIT                         SÉPARATEUR  TYPE   ATTENDUE     LIVRÉE     FACTURÉE    PHARMACIEN       UNITAIRE      UNITAIRE        CONTRÔLE
+                                                                                                                                                                                          ATTENDU       FACTURÉ
+ 250398                        PML     3400927928383        AMOXICILLINE ZENL500MG PDR60ML                        —           —      4           4          4           1.40 €          1.33 €        1.33 €           Aucun écart
+
+ 250436                        PML     3400937665537        BUSPIRONE SAND 10MG CPR SEC 20                        —           —      8           8          8           2.90 €          2.83 €        2.83 €           Aucun écart
+
+ 250397                        PML     3400930294185        CATIOLANZE50MCG/ML COLLY UNI30                        —           —      1           1          1           6.41 €          6.26 €        6.26 €           Aucun écart
+
+ 250358                        PML     3400930057148        DOMPERIDONE ZYDU 10MG CPR 20                          —           —      1           0          0           0.84 €          0.59 €        —             Facture rectifiée
+
+ 250411                        PML     3400930026793        DULOXETINE VIAT 60MG GELU BT28                        —           —      2           2          2           3.67 €          3.12 €        3.12 €           Aucun écart
+
+ 250404                        PML     3760339073140        ELIA CULOT MENST FL ABO L T                           —           —      1           1          1           14.40 €         —             14.40 €          Aucun écart
+
+ 250404                        PML     3760339073133        ELIA CULOT MENST FL ABO XL T                          —           —      1           1          1           14.40 €         —             14.40 €          Aucun écart
+
+ 250398                        PML     3400930308783        EMTR/TEN ZYDU200/245MG CPR B30                        —           —      1           1          1           129.21 €        90.45 €       90.45 €          Aucun écart
+
+ 250409                        PML     3400930001226        ENVARSUS 1MG LP CPR BT 30                             —           —      1           1          1           44.87 €         43.82 €       43.82 €          Aucun écart
+
+ 250412                        PML     3400930101148        FEBUXOSTAT ZENT 120MG CPR BT28                        —           —      1           1          1           6.72 €          4.04 €        4.04 €           Aucun écart
+
+ 250359                        PML     3400937444453        GABAPENTINE ZENT 300MG GELU 90                        —           —      1           1          1           15.56 €         14.01 €       14.01 €          Aucun écart
+
+ 250425                        PML     3400937444453        GABAPENTINE ZENT 300MG GELU 90                        —           —      1           1          1           15.56 €         14.01 €       14.01 €          Aucun écart
+
+ 250409                        PML     3400930093207        GIBITER EASY 160MCG INHAL 120D                        —           —      1           1          1           24.08 €         23.52 €       23.52 €          Aucun écart
+
+ 250409                        PML     3400936414327        IMUREL 25MG CPR PEL BT 50 CYTO                        —           —      1           1          1           7.70 €          7.52 €        7.52 €           Aucun écart
+
+ 250397                        PML     3400934646683        INDOCOLLYRE 0,1% COLLY UNID 20                        —           —      1           1          1           2.68 €          2.62 €        2.62 €           Aucun écart
+
+ 250399                        PML     3400922167381        IRBESART H TEVA150/12MG5 CPR30                        —           —      1           1          1           3.01 €          2.94 €        2.94 €           Aucun écart
+
+ 250397                        PML     3400937776868        MICARDIS PLUS 80/12,5MG CPR/30                        —           —      1           1          1           4.81 €          4.70 €        4.70 €           Aucun écart
+
+ 250398                        PML     3400930252512        NEFOPAM PANP 30MG CPR PEL BT30                        —           —      3           3          3           9.20 €          8.35 €        8.35 €           Aucun écart
+
+ 250368                        PML     3400930258217        PERINDOPRIL ARG EG 2MG5 CPR90                         —           —      2           2          2           9.01 €          7.21 €        7.21 €           Aucun écart
+
+ 250411                        PML     3400927942921        PERINDOPRIL TOS TEVA2MG5 CPR30                        —           —      1           1          1           3.01 €          2.94 €        2.94 €           Aucun écart
+
+ 250358                        PML     3400930325933        ROSUVASTATINE ZENT 5MG CPR 90                         —           —      1           1          1           9.95 €          6.97 €        6.97 €           Aucun écart
+
+ 250425                        PML     3400930325933        ROSUVASTATINE ZENT 5MG CPR 90                         —           —      1           1          1           9.95 €          6.97 €        6.97 €           Aucun écart
+
+ 250397                        PML     3400931375388        SANMIGRAN CPR 50                                      —           —      2           2          2           4.64 €          4.53 €        4.53 €           Aucun écart
+
+ 250404                        PML     3400921803259        SILDENAFIL ACCO 100MG CPR BT12                        —           NR     1           1          1           60.00 €         4.50 €        4.50 €           Aucun écart
+                                                                                                                                                                                                                                             Page 7 / 13
+Livraison du 05/12/2026 Matin                                                                                                                                                                                     Imprimé le 05/12/2026 09:59
+
+Types :      S Stupéfiant       ❄   Froid      € Produit cher        NR   Non remboursé
+
+
+  N° Caisse : 269785       Ticket adresse : 5938 001       N° ordre : 8112115938          Date de facturation : 04/12/2026                                                                                                     Factures rectifiées
+                                                                                                                                                                                                                                      1 ligne
+
+           RÉFÉRENCE                                                                                                                           QUANTITÉ    QUANTITÉ     QUANTITÉ         PRIX            PRIX           PRIX
+          COMMANDE               CANAL       CODE PRODUIT                               PRODUIT                           SÉPARATEUR    TYPE   ATTENDUE      LIVRÉE     FACTURÉE     PHARMACIEN        UNITAIRE       UNITAIRE          CONTRÔLE
+                                                                                                                                                                                                       ATTENDU        FACTURÉ
+ 250397                          PML      3400930162262         SLENYTO 1MG LP CPR BT60                                    —            —      2           2            2           36.01 €           35.17 €        35.17 €          Aucun écart
+
+
+  N° Caisse : 134930       Ticket adresse : 5547 001       N° ordre : 8112115547          Date de facturation : 04/12/2026                                                                                                            Aucun écart
+
+           RÉFÉRENCE                                                                                                                           QUANTITÉ    QUANTITÉ     QUANTITÉ         PRIX            PRIX           PRIX
+          COMMANDE               CANAL       CODE PRODUIT                               PRODUIT                           SÉPARATEUR    TYPE   ATTENDUE      LIVRÉE     FACTURÉE     PHARMACIEN        UNITAIRE       UNITAIRE          CONTRÔLE
+                                                                                                                                                                                                       ATTENDU        FACTURÉ
+ 250403                          PML      3400936155411         CONCERTA LP 18MG CPR 28                                    —            S      1           1            1           12.20 €           —             12.20 €           Aucun écart
+                                                                                                                                                                                                                            Page 8 / 13
+Livraison du 05/12/2026 Matin                                                                                                                                                                      Imprimé le 05/12/2026 09:59
+
+Types :     S Stupéfiant      ❄  Froid     €  Produit cher      NR  Non remboursé
+
+
+ N° Caisse : 307311      Ticket adresse : 8924 001     N° ordre : 8112118924       Date de facturation : 04/12/2026                                                                                                   Aucun écart
+
+          RÉFÉRENCE                                                                                                                  QUANTITÉ   QUANTITÉ    QUANTITÉ        PRIX           PRIX          PRIX
+         COMMANDE              CANAL      CODE PRODUIT                            PRODUIT                        SÉPARATEUR   TYPE   ATTENDUE     LIVRÉE    FACTURÉE    PHARMACIEN       UNITAIRE      UNITAIRE         CONTRÔLE
+                                                                                                                                                                                         ATTENDU       FACTURÉ
+ 250489                        PML     3400938875706        ACIDE FUSIDIQ VIAT CR 2% T15G                         —           —      1           1          1           1.30 €          1.24 €        1.24 €          Aucun écart
+
+ 250489                        PML     3400930304877        BACLOFENE VIAT 10MG CPR 30                            —           —      8           8          8           1.95 €          1.85 €        1.85 €          Aucun écart
+
+ 250489                        PML     3400930206423        CLOBET SUBST 500MCG/G SHP125ML                        —           —      1           1          1           8.66 €          —             8.66 €          Aucun écart
+
+ 250489                        PML     3400934917547        COTRIMOXAZ TEVA800/160MG CPR10                        —           —      4           4          4           1.48 €          —             1.48 €          Aucun écart
+
+ 250489                        PML     3400930138380        DEXTROM BIOG 1MG5/1ML SOL250ML                        —           —      1           1          1           1.50 €          1.47 €        1.47 €          Aucun écart
+
+ 250487                        PML     3400936759459        FEMSEPTEVO 50/ 7/24H DISP4                            —           —      1           1          1           8.05 €          7.86 €        7.86 €          Aucun écart
+
+ 250489                        PML     3400936425262        FLECAINIDE VIAT 100MG CPR 30                          —           —      1           1          1           5.54 €          5.26 €        5.26 €          Aucun écart
+
+ 250489                        PML     3400937807029        FLUCONAZOLE SAND 150MG GELU 1                         —           —      1           1          1           2.02 €          1.82 €        1.82 €          Aucun écart
+
+ 250489                        PML     3400935102911        FLUOXETINE VIAT 20MG GELU 14                          —           —      2           2          2           1.48 €          1.16 €        1.16 €          Aucun écart
+
+ 250487                        PML     3400930525692        INDOCID GELU 25MG 30                                  —           —      1           1          1           2.51 €          2.45 €        2.45 €          Aucun écart
+
+ 250487                        PML     3400930206232        INNOVAIR NEXT100/6MCG INHAL 3                         —           —      1           1          1           69.16 €         67.54 €       67.54 €         Aucun écart
+
+ 250487                        PML     3400936308718        MYFORTIC 180MG CPR BT 120                             —           —      1           1          1           87.02 €         84.99 €       84.99 €         Aucun écart
+
+ 250478                        PML     3400930075074        NORDIMET22MG5 INJ STYLO 4 CYTO                        —           —      1           1          1           60.92 €         59.50 €       59.50 €         Aucun écart
+
+ 250489                        PML     3400930060223        OMEPRAZOLE VIAT 20MG GELU BT14                        —           —      3           3          3           1.10 €          0.86 €        0.86 €          Aucun écart
+
+ 250487                        PML     3400936381926        PARACET EG 1G CPR 8                                   —           —      3           3          3           0.77 €          —             0.77 €          Aucun écart
+
+ 250489                        PML     3400930018224        PREGABALINE VIAT 200MG GELU 84                        —           —      1           1          1           18.03 €         14.07 €       14.07 €         Aucun écart
+
+ 250489                        PML     3400936208490        PROGESTAN GE 200MG CAPS BT 15                         —           —      2           2          2           3.55 €          —             3.55 €          Aucun écart
+
+ 250489                        PML     3400930053812        ROSUVASTATINE VIAT 10MG CPR 30                        —           —      1           1          1           3.71 €          2.90 €        2.90 €          Aucun écart
+
+ 250489                        PML     3400933965303        TOLEXINE GE 50MG CPR BT 28                            —           —      1           1          1           2.73 €          —             2.73 €          Aucun écart
+
+ 250479                        PML     3400937607407        ULTRALEVURE 200MG GELU 30                             —           NR     1           1          1           14.46 €         12.72 €       12.72 €         Aucun écart
+
+ 250487                        PML     3400930234945        UVECAPS 20 000UI CAPS MOL BT 4                        —           —      1           1          1           1.96 €          1.92 €        1.92 €          Aucun écart
+                                                                                                                                                                                                                                Page 9 / 13
+Livraison du 05/12/2026 Matin                                                                                                                                                                         Imprimé le 05/12/2026 09:59
+
+Types :     S Stupéfiant      ❄   Froid     €  Produit cher      NR   Non remboursé
+
+
+ N° Caisse : 170702      Ticket adresse : 7422 001      N° ordre : 8112117422        Date de facturation : 04/12/2026                                                                                                     Aucun écart
+
+          RÉFÉRENCE                                                                                                                    QUANTITÉ    QUANTITÉ    QUANTITÉ        PRIX            PRIX          PRIX
+         COMMANDE              CANAL      CODE PRODUIT                             PRODUIT                         SÉPARATEUR   TYPE   ATTENDUE      LIVRÉE    FACTURÉE    PHARMACIEN        UNITAIRE      UNITAIRE         CONTRÔLE
+                                                                                                                                                                                             ATTENDU       FACTURÉ
+ 250478                         PML     3400936155640        CONCERTA LP 54MG CPR 28                                —           S      1           1           1           19.44 €         —             19.44 €          Aucun écart
+
+ 250478                         PML     3400928001306        METHYLPHE VIAT18MG LP CPR BT28                         —           S      1           1           1           10.28 €         9.77 €        9.77 €           Aucun écart
+
+ 250478                         PML     3400928001535        METHYLPHE VIAT36MG LP CPR BT28                         —           S      1           1           1           13.99 €         13.29 €       13.29 €          Aucun écart
+
+ 250478                         PML     3400938042139        OXYNORMORO 5MG CPR ORODISP 14                          —           S      2           2           2           1.42 €          —             1.42 €           Aucun écart
+
+ 250478                         PML     3400933323691        SKENAN LP 30MG GELU BT 14                              —           S      4           4           4           7.23 €          —             7.23 €           Aucun écart
+                                                                                                                                                                                                                           Page 10 / 13
+Livraison du 05/12/2026 Matin                                                                                                                                                                      Imprimé le 05/12/2026 09:59
+
+Types :     S Stupéfiant      ❄  Froid     €  Produit cher      NR  Non remboursé
+
+
+ N° Caisse : 236154      Ticket adresse : 7524 001     N° ordre : 8112117524       Date de facturation : 04/12/2026                                                                                                   Aucun écart
+
+          RÉFÉRENCE                                                                                                                  QUANTITÉ   QUANTITÉ    QUANTITÉ        PRIX           PRIX          PRIX
+         COMMANDE              CANAL     CODE PRODUIT                            PRODUIT                         SÉPARATEUR   TYPE  ATTENDUE      LIVRÉE    FACTURÉE    PHARMACIEN       UNITAIRE      UNITAIRE        CONTRÔLE
+                                                                                                                                                                                         ATTENDU       FACTURÉ
+ 250487                        PML     3400934423079        ADRIGYL 10000UI/ML GTT BUV10ML                        —           —      2          2           2          1.50 €          1.47 €        1.47 €           Aucun écart
+
+ 250487                        PML     3400933366865        ALFACALCID THX 1MCG CAPS30                            —           —      1          1           1          8.63 €          8.41 €        8.41 €           Aucun écart
+
+ 250487                        PML     3400930192252        AURICULARUM PDR+SOLV FL10ML 1                         —           —      2          2           2          4.77 €          4.66 €        4.66 €           Aucun écart
+
+ 250487                        PML     3400927708190        BRINTELLIX 10MG CPR BT 28                             —           —      1          1           1          19.29 €         18.84 €       18.84 €          Aucun écart
+
+ 250487                        PML     3400938416459        CITRAFLEET PDR SOL BUV SAC BT2                        —           —      1          1           1          6.26 €          6.11 €        6.11 €           Aucun écart
+
+ 250487                        PML     3400935693099        COUMADINE CPR SEC 5MG BT 30                           —           —      1          1           1          4.42 €          4.32 €        4.32 €           Aucun écart
+
+ 250487                        PML     3400938583960        COVERAM 10MG/10MG CPR 30                              —           —      1          1           1          7.91 €          7.73 €        7.73 €           Aucun écart
+
+ 250487                        PML     3400938584332        COVERAM 10MG/10MG CPR 90                              —           —      1          1           1          22.55 €         22.02 €       22.02 €          Aucun écart
+
+ 250487                        PML     3400932825653        CUTACNYL 5% GEL DERM 40G                              —           —      1          1           1          1.93 €          1.89 €        1.89 €           Aucun écart
+
+ 250487                        PML     3400933386856        FONX CR T 15G                                         —           —      1          1           1          2.66 €          2.60 €        2.60 €           Aucun écart
+
+ 250487                        PML     3400932964499        FURADANTINE 50MG GELU BT 21                           —           —      2          2           2          2.73 €          2.67 €        2.67 €           Aucun écart
+
+ 250487                        PML     3400930263723        LACRYADEX 1MG/5MG POM OPHT 10G                        —           —      1          1           1          3.24 €          3.17 €        3.17 €           Aucun écart
+
+ 250487                        PML     3400930225035        LAMICTAL100MG CPR DISPER BT30                         —           —      1          1           1          10.85 €         10.60 €       10.60 €          Aucun écart
+
+ 250487                        PML     3400935281388        LASILIX 40MG CPR SEC 30                               —           —      2          2           2          1.81 €          1.77 €        1.77 €           Aucun écart
+
+ 250487                        PML     3400936571143        LEVOCARNIL 100MG/ML SOL BUV 10                        —           —      8          8           8          6.48 €          6.33 €        6.33 €           Aucun écart
+
+ 250487                        PML     3400930121467        LEVOTHYROX150MCG CPR SEC EXC90                        —           —      1          1           1          7.06 €          6.90 €        6.90 €           Aucun écart
+
+ 250487                        PML     3400930121504        LEVOTHYROX175MCG CPR SEC EXC90                        —           —      1          1           1          8.21 €          8.02 €        8.02 €           Aucun écart
+
+ 250487                        PML     3400933851248        LOCATOP 0,1% CR T 30G                                 —           —      1          1           1          2.03 €          1.99 €        1.99 €           Aucun écart
+
+ 250487                        PML     3400933229160        OROCAL 500MG CPR 60                                   —           —      1          1           1          4.81 €          4.70 €        4.70 €           Aucun écart
+
+ 250487                        PML     3400937224321        PERMIXON 160MG GELU 180                               —           —      1          1           1          40.03 €         —             40.03 €          Aucun écart
+
+ 250487                        PML     3400936441460        PLAQUENIL 200MG CPR DRG 30                            —           —      1          1           1          3.08 €          3.01 €        3.01 €           Aucun écart
+
+ 250487                        PML     3400933484132        PREVISCAN 20MG CPR 30                                 —           —      1          1           1          1.94 €          1.90 €        1.90 €           Aucun écart
+
+ 250487                        PML     3400935160690        QVAR AUTOHALER 100MCG/DOSE 200                        —           —      2          2           2          19.17 €         18.72 €       18.72 €          Aucun écart
+
+ 250487                        PML     3400934429972        TOBRADEX COLLY SUSP FL5ML                             —           —      1          1           1          2.08 €          2.04 €        2.04 €           Aucun écart
+                                                                                                                                                                                                                                    Page 11 / 13
+Livraison du 05/12/2026 Matin                                                                                                                                                                             Imprimé le 05/12/2026 09:59
+
+Types :     S  Stupéfiant      ❄   Froid     €  Produit cher      NR   Non remboursé
+
+
+ N° Caisse : 236154       Ticket adresse : 7524 001      N° ordre : 8112117524        Date de facturation : 04/12/2026                                                                                                         Aucun écart
+
+          RÉFÉRENCE                                                                                                                       QUANTITÉ    QUANTITÉ    QUANTITÉ         PRIX           PRIX           PRIX
+          COMMANDE              CANAL      CODE PRODUIT                              PRODUIT                          SÉPARATEUR   TYPE   ATTENDUE      LIVRÉE    FACTURÉE     PHARMACIEN       UNITAIRE       UNITAIRE         CONTRÔLE
+                                                                                                                                                                                                ATTENDU        FACTURÉ
+ 250479                         PML      3546890039975        URGOSTART+ PA BORD 8CMX8 16 T                           —            —      1           1           1           35.10 €          —             35.10 €          Aucun écart
+                                                                                                                                                                                                                           Page 12 / 13
+Livraison du 05/12/2026 Matin                                                                                                                                                                      Imprimé le 05/12/2026 09:59
+
+Types :     S Stupéfiant      ❄  Froid     €  Produit cher      NR  Non remboursé
+
+
+ N° Caisse : 542754      Ticket adresse : 7542 001     N° ordre : 8112117542       Date de facturation : 04/12/2026                                                                                                   Aucun écart
+
+          RÉFÉRENCE                                                                                                                  QUANTITÉ   QUANTITÉ    QUANTITÉ        PRIX           PRIX          PRIX
+         COMMANDE              CANAL     CODE PRODUIT                             PRODUIT                        SÉPARATEUR   TYPE   ATTENDUE     LIVRÉE    FACTURÉE    PHARMACIEN       UNITAIRE      UNITAIRE        CONTRÔLE
+                                                                                                                                                                                         ATTENDU       FACTURÉ
+ 250487                        PML     3400934920448        ALDARA 5% CR SAC 12                                   —           —      1          1           1          46.69 €          45.60 €      45.60 €          Aucun écart
+
+ 250487                        PML     3400932676729        ANTADYS 100MG CPR 15                                  —           —      1          1           1          2.22 €           2.17 €       2.17 €           Aucun écart
+
+ 250487                        PML     3400938203820        AZYTER 15MG/5G COLLY UNIDOSE 6                        —           —      1          1           1          4.30 €           4.20 €       4.20 €           Aucun écart
+
+ 250489                        PML     3400938736458        CEFPODOXIME VIAT 40/5 BUV100ML                        —           —      1          1           1          4.72 €           4.60 €       4.60 €           Aucun écart
+
+ 250487                        PML     3400931623298        COLPOTROPHINE CAPS GYNECO 20                          —           —      1          1           1          3.85 €           3.76 €       3.76 €           Aucun écart
+
+ 250487                        PML     3400932905997        DIFFU K GELU BT/40                                    —           —      3          3           3          1.82 €           1.78 €       1.78 €           Aucun écart
+
+ 250487                        PML     3400930271216        DIPROSALIC LOT FL30ML                                 —           —      1          1           1          2.43 €           2.38 €       2.38 €           Aucun écart
+
+ 250487                        PML     3400930037928        ENTRESTO 97MG/103MG CPR PEL 56                        —           —      1          1           1          102.12 €         99.73 €      99.73 €          Aucun écart
+
+ 250487                        PML     3400934147425        FEMARA 2MG5 CPR 30                                    —           —      1          1           1          29.83 €          29.13 €      29.13 €          Aucun écart
+
+ 250487                        PML     3400926649975        FORXIGA 10MG CPR PEL BT30                             —           —      2          2           2          33.68 €          32.89 €      32.89 €          Aucun écart
+
+ 250487                        PML     3400932487813        HAVLANE CPR SECAB 1MG 20                              —           —      1          1           1          2.18 €           2.13 €       2.13 €           Aucun écart
+
+ 250487                        PML     3400934313219        HELIKIT 75MG PDR P SOL BUV BT                         —           —      1          1           1          27.22 €          26.58 €      26.58 €          Aucun écart
+
+ 250479                        PML     3401040669580        HYLO CONFORT+COLLY HYD F10ML T                        —           —      1          1           1          7.50 €           —            7.50 €           Aucun écart
+
+ 250487                        PML     3400935533951        INEXIUM 40MG CPR BT/28                                —           —      1          1           1          5.69 €           5.56 €       5.56 €           Aucun écart
+
+ 250487                        PML     3400935601650        KEPPRA 500MG CPR PEL BT/60                            —           —      1          1           1          21.74 €          —            21.74 €          Aucun écart
+
+ 250487                        PML     3400930119778        L THYROXIN HNG 50MCG CPR BT100                        —           —      1          1           1          2.73 €           2.67 €       2.67 €           Aucun écart
+
+ 250487                        PML     3400930145951        LEVOFREE 0,05% COLLY SOL FL5ML                        —           —      1          1           1          4.83 €           4.72 €       4.72 €           Aucun écart
+
+ 250487                        PML     3400930065556        LEVOTHYROX 25MCG CPR SEC EXC30                        —           —      1          1           1          0.68 €           0.67 €       0.67 €           Aucun écart
+
+ 250487                        PML     3400930065662        LEVOTHYROX 50MCG CPR SEC EXC30                        —           —      1          1           1          1.03 €           1.01 €       1.01 €           Aucun écart
+
+ 250487                        PML     3400930121429        LEVOTHYROX100MCG CPR SEC EXC90                        —           —      1          1           1          4.72 €           4.61 €       4.61 €           Aucun écart
+
+ 250479                        PML     3400930273777        METHOCARBAMOL ARRO 500MG CPR20                        —           NR     2          2           2          5.20 €           4.16 €       4.16 €           Aucun écart
+
+ 250487                        PML     3400936366848        MONOSEPT 0,25PMIL COLLY UNID30                        —           —      1          1           1          2.64 €           2.58 €       2.58 €           Aucun écart
+
+ 250489                        PML     3400935811387        PROGESTAN GE 100MG CAPS BT 90                         —           —      1          1           1          9.90 €           —            9.90 €           Aucun écart
+
+ 250489                        PML     3400930010365        QUETIAPINE VIAT LP400MG CPR 30                        —           —      1          1           1          18.83 €          14.69 €      14.69 €          Aucun écart
+                                                                                                                                                                                                                            Page 13 / 13
+Livraison du 05/12/2026 Matin                                                                                                                                                                       Imprimé le 05/12/2026 09:59
+
+Types :     S Stupéfiant      ❄  Froid      € Produit cher      NR   Non remboursé
+
+
+ N° Caisse : 542754      Ticket adresse : 7542 001     N° ordre : 8112117542        Date de facturation : 04/12/2026                                                                                                   Aucun écart
+
+          RÉFÉRENCE                                                                                                                   QUANTITÉ   QUANTITÉ    QUANTITÉ        PRIX           PRIX          PRIX
+         COMMANDE              CANAL      CODE PRODUIT                            PRODUIT                         SÉPARATEUR   TYPE  ATTENDUE      LIVRÉE    FACTURÉE    PHARMACIEN       UNITAIRE      UNITAIRE         CONTRÔLE
+                                                                                                                                                                                          ATTENDU       FACTURÉ
+ 250487                        PML     3400937071253        RHINOMAXIL SUSP PULV NAS D120                          —           —      2          2           2          5.10 €           4.98 €        4.98 €          Aucun écart
+
+ 250487                        PML     3400934936708        SOLUPRED CPR 5MG ORODIS CPR30                          —           —      1          1           1          2.14 €           2.09 €        2.09 €          Aucun écart
+
+ 250489                        PML     3400936005167        SPAGULAX PDR EFFV S SUC SAC20                          —           —      2          2           2          2.59 €           —             2.59 €          Aucun écart
+
+ 250487                        PML     3400931927501        STAGID CPR SEC 30                                      —           —      1          1           1          1.94 €           1.90 €        1.90 €          Aucun écart
+
+ 250487                        PML     3400935658432        SYMBICORT 200MCG6 TURBUH D/120                         —           —      1          1           1          26.30 €          25.69 €       25.69 €         Aucun écart
+
+ 250487                        PML     3400935997302        SYMBICORT 400MCG12 TURBUH D/60                         —           —      1          1           1          26.30 €          —             26.30 €         Aucun écart
+
+ 250487                        PML     3400934424021        TRANSIPEG 5G9PDR SOL BUV SAC20                         —           —      2          2           2          2.48 €           2.43 €        2.43 €          Aucun écart
+
+ 250487                        PML     3400930163887        TWICOR 10MG/10MG CPR PEL BT30                          —           —      1          1           1          13.94 €          13.61 €       13.61 €         Aucun écart
+
+ 250487                        PML     3400934438738        VENTOLINE 100MCG AERO DOSE 200                         —           —      2          2           2          3.24 €           3.17 €        3.17 €          Aucun écart
+
+ 250487                        PML     3400932054411        VOGALENE 15MG GELU 20                                  —           —      1          1           1          3.35 €           3.27 €        3.27 €          Aucun écart
+                                                                                                                                                                                                                                      Page 1 / 1
+Livraison du 05/12/2026 Matin                                                                                                                                                                             Imprimé le 05/12/2026 09:59
+
+Types :     S  Stupéfiant      ❄  Froid      € Produit cher       NR   Non remboursé
+
+OCP - FROID              2 Caisses                                                                                                                                                                                            Aucun écart
+
+
+
+
+ N° Caisse : 211414       Ticket adresse : 7108 001      N° ordre : 8112117108        Date de facturation : 04/12/2026                                                                                                        Aucun écart
+
+          RÉFÉRENCE                                                                                                                       QUANTITÉ    QUANTITÉ    QUANTITÉ         PRIX           PRIX          PRIX
+          COMMANDE              CANAL      CODE PRODUIT                              PRODUIT                         SÉPARATEUR    TYPE   ATTENDUE     LIVRÉE     FACTURÉE    PHARMACIEN        UNITAIRE      UNITAIRE          CONTRÔLE
+                                                                                                                                                                                                ATTENDU        FACTURÉ
+ 250478                         PML      3400930083161        FIASP FLEXTOUCH STYLO 3ML BT 5                          —            ❄      1           1           1           28.78 €         —              28.78 €          Aucun écart
+
+ 250478                         PML      3400930016671        TOUJEO 300UI/ML SOLO STY1ML5 3                          —            ❄      2           2           2           32.31 €         —              32.31 €          Aucun écart
+
+ 250478                         PML      3400926857981        TRESIBA FLEXTOUCH STYL 200UI 3                          —            ❄      2           2           2           51.83 €         —              51.83 €          Aucun écart
+
+
+ N° Caisse : 514720       Ticket adresse : 6597 001      N° ordre : 8112116597        Date de facturation : 04/12/2026                                                                                                        Aucun écart
+
+          RÉFÉRENCE                                                                                                                       QUANTITÉ    QUANTITÉ    QUANTITÉ         PRIX           PRIX          PRIX
+          COMMANDE              CANAL      CODE PRODUIT                              PRODUIT                         SÉPARATEUR    TYPE   ATTENDUE     LIVRÉE     FACTURÉE    PHARMACIEN        UNITAIRE      UNITAIRE          CONTRÔLE
+                                                                                                                                                                                                ATTENDU        FACTURÉ
+ 250403                         PML      3400933775155        HAVRIX1440 VAC HEPAT A 1SERING                          —            ❄      1           1           1           19.65 €         —              19.65 €          Aucun écart
+
+ 250403                         PML      3400937722988        LANTUS 100UI SOLOST STYL3ML 5                           —            ❄      1           1           1           33.59 €         —              33.59 €          Aucun écart
+
+ 250403                         PML      3400936873742        REPEVAX SUSP INJ0ML5 SRG+AIG 1                          —            ❄      1           1           1           19.92 €         —              19.92 €          Aucun écart
